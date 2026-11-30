@@ -1,0 +1,10 @@
+{
+  "type": "INSERT",
+  "label": "Insert",
+  "fields": {
+    "iso_designation": { "kind": "text", "required": true },
+    "insert_grade": { "kind": "text", "required": true },
+    "cutting_edges": { "kind": "integer", "minimum": 1 },
+    "coating": { "kind": "enum", "values": ["TiAlN", "AlTiN", "TiN", "TiCN", "AlCrN", "DLC", "UNCOATED"] }
+  }
+}

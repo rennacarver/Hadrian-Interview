@@ -1,0 +1,2319 @@
+Today, I'm sitting down with Chris
+Power, the founder and CEO of Hadrian.
+Hadrian has opened six factories since
+like 2022. Latest one being 2.2 million
+square feet. Want to start this off with
+what does it actually require to scale
+manufacturing in the United States?
+>> Uh
+a lot. Um
+put putting aside the raw horsepower and
+pain,
+I think actually it is
+GPU-style
+stations that can be modularly
+configured inside a factory,
+which gives you standards to automate
+against,
+and then a very complex organization
+that can build real manufacturing
+autonomy.
+Uh and the third thing is a very careful
+balance of physical AI software and a
+new American workforce.
+>> Do you want to go into what does it mean
+to have like a GPU as a factory?
+>> So, most
+um production lines are set up
+linearly like a CPU.
+Like you can do more things, but they're
+running linearly. So, you know, there's
+there's like a
+60-minute component that then goes into
+a
+2-hour assembly process, and you're kind
+of just running things like this.
+Linearly.
+The GPU is more like everything is so
+standardized and automated that you can
+run a high-mix low-volume factory like
+as as efficiently as a low-mix
+high-volume factory,
+and manage peak capacity like you manage
+GPUs.
+It's very complicated to do, but in it's
+the only way you get like real high-mix
+low-volume performance at a factory
+scale.
+>> One of the things that you talked about
+earlier today was this idea that you
+have to basically, if you want a
+contract, you have to kind of build
+ahead of the contract, and you have to
+build a factory to show that you're
+serious enough to actually, you know,
+own it. How does that work?
+>> Uh
+well,
+let me give you an analogy.
+So, AWS
+uh
+you know, developed the largest cloud
+computing capacity ever.
+And then and then second, started
+selling it to the market.
+But they already had the largest Yeah.
+data store
+for Amazon engineering and Amazon retail
+as the first customer.
+So, it's pretty believable that like
+hey, you're running
+AWS internally for Amazon, you can start
+selling it to like Stripe.
+Contract manufacturing in the United
+States is this big chicken and the egg
+problem where
+it makes sense to anybody that hey, you
+are designing a new low-cost
+interceptor.
+Why would any good startup
+build their own vertically integrated
+factories at a worse unit economic
+position than Hadrian?
+It doesn't make sense. What what does
+make sense is that
+there is no starting point of capacity.
+Um
+so, Shenzhen, for example, if you start
+today a new humanoid robot
+and you have a circuit board. You're not
+going to start your own circuit board
+factory because there's a bunch of
+capacity, so it's obvious to you that
+you tap into it and you can trust it cuz
+it's at scale.
+The United States has no contract
+manufacturing capacity.
+So, if you want anyone to take a big bet
+on you, you have to basically build
+at least 50% more like 1.2x the percent
+of your future sales capacity ahead of
+having those contracts, otherwise
+you're going to be so far behind the
+eight ball of [snorts] both optics and
+execution, execution being the most
+important thing because manufacturing
+what we sell in manufacturing is trust
+that you're never going to scale.
+Okay, so we're building a data center.
+Okay.
+Um we've never built a data center
+before.
+How how much easier it is it for you to
+rent GPUs from me in my data center
+where it's already half built
+as opposed to like on a slideshow?
+So, American reindustrialization is
+largely the former problem. Not because
+people are
+bullshitting, just because
+the capacity doesn't exist.
+So, you have to build it ahead of
+demand.
+Uh which takes a lot of [snorts]
+guts and capital.
+>> There's this funny thing that you
+mentioned earlier today, which was this
+idea that to actually get some of the
+contracts that you're going for, it just
+takes 2 years from the start line. And I
+think this is kind of unique where you
+both have to project out here's what the
+contract might be and build the capacity
+for it, and also not know necessarily
+when it's going to come. How do you kind
+of like math that in your brain?
+>> So, so the math is bone right and
+execution risk.
+Execution risk is the easier one because
+once you understand that any factory
+build out or, you know, I buy a 3D
+printer or CNC machine or
+robot, there are so many things that can
+go wrong that if you say it's going to
+take 8 months to get here, I know from
+experience that it's going to be
+somewhere between 8 and 1/2 weeks to 10
+and 1/2 weeks.
+Point number one.
+Point number two is
+if I told you to build a drone factory
+and a missile factory,
+you would think that that is binary risk
+in the sense that
+to win either of those contracts, you
+would have to
+deploy CapEx and human capital,
+but like both to have an equal chance of
+winning those contracts.
+If, the big if, if you have a flexible
+workforce and flexible CapEx via
+software.
+The risk mitigation you can do is that
+80% of your CapEx, you can switch from
+program to program.
+Like data centers. You don't know
+whether the consumer
+uh chat GPT is going to take more demand
+than Anthropic
+enterprise compute, but you do know that
+they're going to share the same GPU
+cluster.
+You can get manufacturing 80% of the way
+there to the flexible risk rate.
+If you are detail-oriented enough to
+break down every product into the
+manufacturing method
+and underneath the manufacturing method,
+the specific CapEx,
+which is extremely complicated, but if
+you are capable of doing that, then you
+can make
+bets that are not risky to you that are
+extremely risky to everyone else.
+>> Do you want to go through like one of
+those bets that is extremely risky?
+>> If you were to build a if you were to
+just look at um building a new
+$300 million casting facility and you
+had no contracts.
+And the CapEx takes 2 years to get here,
+which means you're in production in year
+three, best case.
+If you were looking at that linearly for
+um castings for turbine blades, for
+argument's sake.
+You'd have to be damn sure that you the
+demand is still going to be there in
+year four and
+>> Okay.
+>> If you break down the CapEx that is
+linked to the process that is a subset
+of the output, which is a
+let's call it a Manel casting.
+And you do the same thing for
+uh munitions,
+40% of which are castings that are never
+going to be added if because they're not
+they wobble too much.
+And there are some unique bits of CAPEX
+for sure, but 80% of it can be shared.
+And
+you are willing to have a 20% larger
+CAPEX bill that buys you 100%
+flexibility.
+What you're actually doing is deploying
+300 million CAPEX against
+three demand signals,
+not one linear one.
+But that is down to the level of detail
+of
+Hey, uh
+both tonnage of pour
+by alloy.
+And for like a molding line,
+uh
+Yeah.
+Uh
+envelope size of average component by
+floor space. All this can be done. It's
+just
+stupidly detail-oriented. It's very
+precise.
+>> Your previous factories were like 20,000
+square feet and then 100,000 square feet
+and then you jump to like 2.2 million.
+How do you kind of think through what
+risk you're willing to take on what
+timeline in order to just build the
+capacity that you see demand for a few
+years out?
+>> So I I think there's
+um people think about risk very poorly.
+And I'll give you a couple of examples.
+Um
+Firstly, for large companies,
+CAPEX risk is binary. What do I mean by
+that? Um what I what I mean is
+you may think traditionally that if you
+were building a
+large circuit board facility to win a
+large supply chain contract for drones,
+like from our friends
+as Sauron may need to buy a lot of
+circuit boards,
+that
+you would really like to have the
+contracts before you
+bought a billion dollars in CAPEX.
+And if you don't get the contracts, your
+company's dead.
+Well, that that is true.
+What is more real is
+you have a 0% chance of growing revenue
+unless you spend a billion in CapEx
+because no one's going to give you a
+production contract unless you've
+already started executing.
+And in the in the second instance is
+you bought all the CapEx and if you
+don't close the contract, your company
+dies. But at least now you have a more
+than 50% chance of
+executing the revenue.
+So, it is
+binary in the sense that you need to
+deploy billions of dollars ahead of
+contracts
+and it doesn't mean that that is not a
+company-killing event.
+It just means that
+you've increased your probability to
+more than 50% and if you don't deploy a
+billion dollars in CapEx, you're 100%
+dead or you're a hundred-million-dollar
+acquisition.
+And until you're at I think roughly 50
+billion in scale, every CapEx bet is a
+company-killing event.
+But what is more true is that if you
+don't do it, you're 100% dead.
+And that's how that's how we think about
+it.
+>> I remember 2 and 1/2 years ago when I
+first interviewed you, we were having
+some conversation afterwards. I asked
+you like, what do you think the
+probability is that Hadrian makes it?
+And you said something along the lines
+of 20%. And I I remember thinking,
+that's [ __ ] wild. Like, that's crazy
+that you think that. But since then, you
+know, you've continued to if you're
+saying like a 50 billion in scale,
+suddenly you're not going to die every
+time.
+Right now, you're still on that like
+curve. Um
+>> Yeah, because each each year to grow,
+you have a time constant that your CapEx
+build is 2 years outside of the revenue
+curve. So, every bet you make, you're
+dead.
+So, the risk doesn't trade until you
+stop growing.
+>> How do you think the risk has changed
+over the past 2 and 1/2 years from like
+>> Has has the like risk of, you know,
+death gone from you know,
+very very high at 80% to like 30% or how
+does that change?
+>> straight at 80%?
+>> Crazy.
+>> It's not because of a risky, it's
+because
+the fundamental construct is that if you
+want to continue having venture returns
+and a relatively decent cost of capital,
+which is required for the
+reindustrialized mission.
+Therefore, you are always growing your
+risk balance sheet. Let's call it capex
+or R&D
+by
+double the same amount.
+And the only reason the risk retires is
+if you slow your growth to 20% because
+then your cash flows catch up to your
+capex bets.
+Now, you can get extremely good at
+uh
+forecasting,
+tracking.
+Like we're not yolowing billion dollars
+of capex. It's very intentional. But if
+you if you deploy two billion in capex
+now
+today.
+That gives you the opportunity to grow
+to five billion in revenue in 2028.
+Now, if you don't grow to five billion
+in revenue in 2028 you don't have any
+venture returns.
+If we also don't grow five billion in
+revenue by 2028 the capex bill is such
+that you know,
+you're
+turbo [ __ ]
+So, the only option is to do about the
+ones. So, until such time as you're
+growing 20% year over year
+then the risk doesn't retire.
+>> There was this amazing line that Jeff
+Bezos once talked about where there's
+this idea of two-way doors and one-way
+doors. And two-way doors you can go in
+and make a decision and then walk that
+decision back if it doesn't work.
+One-way doors, you basically go and
+if the thing doesn't work, you've
+committed.
+>> Yep. But Isaiah from Valor has this
+other idea where he's like, in order to
+move fast, I've had to sprint through
+some one-way doors.
+How do you think about sprinting through
+one-way doors in order to maintain a
+high pace?
+>> I think about it in two modes. One is
+um
+and it's mostly about time.
+As I don't give you a practical example.
+And we try to teach the same old time.
+So let's say you're building a um
+automated welding line.
+And you have to deliver a working
+prototype in month 10.
+But your CAPEX lead times are 9 months.
+And to be 100% accurate around
+what robot is it, what's the station
+look like, is it the right weld, um
+it's going to take you 3 months. Best
+team in the world is going to take you 3
+months. Okay.
+That doesn't work
+cuz then you're in month 13.
+So how do you hit the timeline while
+minimizing the risk hedge of the of what
+you can't control, which is time?
+The answer is
+if you break down that automated welding
+station,
+maybe it's a million dollars. Maybe 800
+grand is single skew things like the
+particular machine and the rest of it is
+a robot arm, a couple other things.
+If you're running a big platform like
+Hadrian, what you can do is say, "Hey
+guys,
+you need to spend 3 weeks out of 4 weeks
+being 100% sure that this big block of
+CAPEX is 100% because that
+you can't change that.
+But
+let's
+hash in a rough idea of what robot arms
+are going to fit.
+And if you're wrong, it's going to cost
+us 50 grand cuz we have to reuse the
+robot arm for something else.
+But if you miss the timeline, the
+company is dead because
+the customer cancels the contract.
+So, you got to think about it as
+CapEx CapEx and long engineering
+projects are all one by twos.
+And you're better off spending 30% more
+to bake in hedges.
+Cuz the one thing you can do is
+[ __ ] We ordered all the CapEx and we
+got some of the engineering predictions
+wrong, so it cost us 3 weeks because we
+screwed up an API integration or Okay,
+that happens all the time.
+But then you're 3 weeks late.
+What you can't do is order 9 months
+worth of CapEx, it arrives, and on 9
+months and day one you realize you're
+wrong, and then you're at 18 months
+risk.
+So, you have to balance
+execution timelines against bets.
+But if you're dealing with the thing
+about software or sales or whatever is,
+it's bad to miss a month, it's bad to
+miss a quarter,
+but you can recover from it because you
+can
+observe the problem and then pivot.
+And your correction time is
+maybe maybe maybe you maybe you burn 10
+million in runway, but you can you can
+pivot.
+CapEx is a whole different ballgame.
+And if you don't have 100% certainty
+that the CapEx you're buying is correct,
+then you have to hedge.
+Uh and then you have to finalize that
+hedge across different trade spaces.
+So, that's that's the way we think about
+it.
+Um
+the second most important way is
+one of my favorite lines of all time is
+sometimes you just got to roll a hard
+six.
+What does that mean? It means that
+sometimes
+actually most of the time
+you just got to be right.
+And
+in businesses where you're dealing with
+long correction timelines,
+you just have to be really [ __ ] good.
+And one of my This is one of my favorite
+TV shows of all time is
+Battlestar Galactica. And
+you're fighting an asymmetric war and
+you don't know what's going on and
+everyone's like, well, we you know, we
+got to we're going to go raid this fuel
+depot and all this
+and the opposing force is 10 times
+bigger.
+And you know, you're going to risk a lot
+of
+fighter jets going getting this, you
+know, fuel for a Battlestar.
+And everyone's like, well, we're going
+to lose you know, it's it's very risky.
+It's super asymmetric. It's never going
+to work. But the option space is
+basically
+you don't do it, you don't win and you
+run out of fuel.
+Or you just win and you got to roll a
+hard six and you got to, you know, like
+in in in in Dungeons and Dragons it's a
+natural 20.
+So mostly the right attitude is
+there's no way to manage this.
+You just got to roll a bunch of hard
+sixes.
+And if you once you understand that that
+is the business,
+that's fine.
+But there are no one-way or two-way
+doors. There are there are only
+one-way doors.
+And then you got to get very good at
+doing that
+and understanding the difference between
+something that you can fix later and
+something that you're not going to be
+able to fix later.
+I'll give you a great example.
+So usually when you're constructing a
+factory,
+you want to have a very good design
+and layout. And the layout determines
+your construction costs because some
+parts of the layout you need
+very expensive foundations and
+electrical, clean rooms, etc.
+If you're moving fast,
+you're not going to have the perfect
+layout. You want to really think it
+through because whatever the layout like
+once you land the capex,
+it's stuck. And a lot of factory layout
+determines your operating efficiency in
+weird ways. Travel time, sure, but like
+where people communicate and stuff like
+that. What the way one of the ways we
+think about it is, okay, the one of the
+longest poles in factory bring up is
+literally where the electrical drops and
+where the foundations are.
+Now, if you want to aim for perfection,
+maybe you don't have to lay 20-in
+concrete vibration isolated foundations
+everywhere.
+But, if you want to kick off
+construction tomorrow, you're better off
+spending
+$25 million on foundations instead of
+$15 million, so that you're buying your
+so that you're buying your layout team 4
+months' worth of simulation time,
+and they can put the cap backs wherever
+they want.
+And that is a calculation of [snorts]
+terminal efficiency value of that
+factory.
+Um
+so we over invest in things like
+uh we're going to do electrical drops
+everywhere.
+And the reason why we do that is you can
+pay an electrical contractor to do
+electrical drops everywhere,
+and you're not going to use 30% of them.
+That's kind of counterintuitive, but
+one, they can just do mass electrical
+drops in 2 weeks, bang them everywhere,
+and then a you know, a manufacturing
+engineer can connect an electrical drop
+to a machine.
+So, you want to arbitrage the very
+expensive lock-in things while not
+waiting for long lead
+decisions like foundation build-outs or
+cap ex selection.
+And
+you have to think about the calculation
+of risk in a kind of different way.
+>> There's this idea in warfare of like
+asymmetry, where if you have like take
+China for example, where they have like
+232 to 1 shipbuilding capacity to the
+United States, if you tried to just
+front, you know, gun it and build a
+bunch of shipbuilding capacity in the
+United States, you couldn't beat them.
+But, if you can figure out like how to
+take out their shipbuilding capacity and
+stuff, you can kind of like even the
+playing field. Um is there such a thing
+in manufacturing as like asymmetric
+manufacturing?
+>> No.
+>> [ __ ]
+>> There's asymmetric products.
+Like I think you can design a thing
+that's got to cost a kilo of a thousand,
+you know.
+There's no asymmetric asymmetric
+manufacturing. There's
+scale flexi- scale flexibility and
+agility, which we can do.
+Um
+there's no asymmetric manufacturing
+method where
+you magically going to make a
+Tomahawk casting for a dollar.
+You know, it doesn't exist.
+>> When you built the first factory uh in
+2022, I got to imagine that there's a
+whole bunch of things that you did back
+then that you would not do today if you
+were to build the same factory. What
+have been the biggest learnings of how
+to build factories really efficiently
+over the past like four years?
+>> I'll break the answer into two, which is
+factory development and then um
+like factory design.
+And the first one is really easy and
+I'll tell you a story. So,
+um one of the big things we do at our
+one of the parts of Opus is called
+Mother Brain and effectively
+we take over all the CapEx software and
+reprogram it.
+And you need some decent APIs into the
+CapEx or at minimum you need a text file
+that you can read.
+But it's brutal engineering.
+Okay, so you're a small startup and you
+got six million in CapEx to spend, so we
+buy two types of machines. Makes sense.
+And you call the president of the German
+CapEx vendor
+cuz your team sent them an email saying,
+"Can we please have the API documents?"
+and they think you're a hacker
+cuz no one's ever asked for the API to
+the machine before.
+And you explain it to them and they they
+give you the API documents and you read
+them and it looks all fine.
+When you get to the factory floor, what
+ends up happening is
+both brands of machines, the API that
+reports off the hardware is completely
+different. So, it gives stochastic
+inconsistent results.
+And one of the CapEx brands,
+you hit all the APIs just to test it,
+and 50% of the API calls for a return
+like nicht implementiert yet in German.
+And you realize that actually what
+you're doing, and you know, you you try
+to build software on top of it, and one
+of them takes 12 weeks, and the other
+one takes 2 weeks.
+So, what you realize is actually what
+you're doing is dealing with a bunch of
+unknown unknowns. So, you build every
+single plan against the fact that
+everyone's going to fail against you.
+And you start building capability
+engineering systems around it. So, you
+never expect like
+the PLC of the world robot
+until you've literally integrated it,
+you have no idea what reality looks
+like.
+Which is fine as long as you build
+boatloads of hedges into your timeline,
+and you plan around the fact that the
+industry is [ __ ]
+In terms of factory
+design, the biggest lesson is that
+um
+people design factories around the
+success case.
+And the success case is like
+90% yield,
+smooth flow, etc. I'm not talking about
+like maintenance downtime, just
+One of the things we do, which I think
+is you can only do with software-powered
+factories, but makes complete sense, is
+you have a ton of slack capacity that's
+just based around failures.
+So, the analogy I'll use is like, okay.
+So, you've got a a five-lane freeway,
+and a bunch of waymos.
+And some of them are going to get
+screwed up at some point, right?
+And you've seen traffic jams, right?
+You hit the brakes, everything backs up.
+What you actually want to do is as soon
+as someone has a blown tire, there's a
+there's an off-ramp, or there's a a slip
+lane on the freeway where they can just
+wait, but it doesn't hold everything
+back. Most factories are designed
+with the CAPEX, the people, and the
+let's call it business processes
+that if one of the cars blows a tire,
+there's no off-ramp.
+And I'm not saying you trash the car,
+you need to send it back and fix the
+tire,
+but you're sacrificing this like
+kind of industrial engineering
+efficiency for like, you know what you
+would have wished when that car blew a
+tire? Man, I really really wish I had an
+off-ramp so I could put that to the side
+and fix it while not holding up five
+lanes of traffic at rush hour.
+Now, what it requires is that every bit
+of every station inside the factory is
+so standardized that you can switch
+things out like a GPU.
+And you have high enough efficiency that
+it doesn't hurt your margins or
+whatever.
+But that is that is one thing that we've
+learned
+very well.
+Um the second thing we've learned is
+that there is a limit to software
+complexity
+that doesn't right match the physical
+world. And I'll give you an example.
+So, in in manufacturing, you've got
+Yeah.
+Production and inspection, and you've
+got some Let's say they're components.
+And they're components that have stable
+processes at some yield rate. And the
+important thing about yield is you can
+predict it.
+Cuz if you can predict yield and it's
+20%, you just make 10, you get eight.
+And and it flows through.
+Um
+And then you have new product
+introduction where you're you're you're
+machining something, you're welding
+something, you're inspecting it. You're
+not 100% sure that that's the right
+process.
+And you Yeah, you you need to make one
+to Okay.
+Now, you end up with this big queuing
+system.
+So, something goes from manufacturing to
+inspection.
+And what you want to do in new product
+introduction is have the highest rate of
+the the lowest possible impedance
+between inspection data and
+manufacturing
+because the thing that creates cost or
+light delivery to the customer is the
+not the cycle time of the manufacturing
+and the inspection, but the
+the back and forth.
+So, if you make something, I want to
+inspect it in an hour, so the feedback
+loop happens like this.
+So, in software land, this is pretty
+easy like queuing theory.
+So, if you scan an MPI component into
+the queue, it goes to the top of the
+inspection queue, and there's a you
+know, this this is very easy software.
+In reality, it never works like that.
+So, what you do is you have a physical
+set of CAPEX that's just for the fast
+line.
+And there's this odd property where
+that's not just because humans are dumb,
+it's not because the the this it's
+you literally need to separate your
+fast response part of the factory.
+It can be there can be a robot between
+it.
+And the interesting about that is
+is software gen software tends to design
+itself
+towards the physical layout of systems.
+So, you need to kind of like bake the
+factory to the natural software
+workflows.
+And that you want to
+match that as close as possible, so it's
+interpretable.
+You know, and the rest of it is like,
+you know, you just you just got to
+[ __ ] go like hell.
+>> On kind of the same thread of sprinting
+through one-way doors, what's been the
+best example of
+something that went absolutely horribly
+wrong, should have killed the company,
+and somehow you're able to like pull a
+rabbit out of a hat and stop it.
+>> All right. So,
+one very clear example is
+this was a couple of years ago when we
+had we had a lot of money for a series A
+company, but in aggregate a lot not a
+lot of money.
+Um and we're landing we're landing CAPEX
+2 months before customer contracts hit.
+Which is what you do.
+You know.
+Um
+I ideally, you know, I I I owe you a bit
+of compute and I switch on the GPU 2
+months before. You don't want it a day
+before, but yeah.
+And we we we bought all this new
+equipment, incredibly reputable vendor.
+And about eight a couple of weeks in,
+about 4 months before we had a bunch of
+contract deliverables for a very early
+customer um that was very important. For
+more importantly, we were coming up to a
+fund raise, so you couldn't miss a
+delivery quota. Cuz the whole bet is it
+you know obviously the thesis is real,
+but can you execute against it?
+And two of my
+top guys came running up to the office
+and they said like, "Hey, and I won't
+won't name the vendor
+and there's you know, there's some
+rust." I'm like, "Okay."
+"And we think it's terminal." I'm like,
+"Okay."
+"And we've called the vendor and they
+think you know, it's not a problem.
+There's not a problem."
+Now, our guys are like the best in the
+world. So, you got to assume that
+they're like, yeah, days at least if not
+weeks ahead of
+you know, the vendor's self-management
+of And it turns out that within within
+48 hours we did test the fact that a
+subcomponent on these in these bits of
+capex
+um
+they they had switched out the
+subcomponent vendor in this country that
+produced the capex.
+So, you know, the car analogy would be
+we kept buying Toyota Camrys, but they'd
+switched out the tire vendor.
+Which is fine. People people do it all
+the time.
+And we worked and because of the serial
+numbers, like we had 40 machines and the
+serial numbers were like 600 to 800,
+which means there's a batch problem,
+right?
+It was propagating really fast. So, we
+realized and you know, the response plan
+from the vendor in the warranty was
+basically like
+"Well, we'll get it done by
+Thanksgiving." And Thanksgiving would
+have killed the company cuz the their
+fix-it plan was we're going to
+deconstruct machines one by one. We're
+going to replace the stuff. They didn't
+really understand that you could you had
+to replace it completely because it's
+rust, you know.
+And the the guys were right. I spent 48
+hours on it myself and I I agree with
+them.
+Um and then I spent a week straight
+yelling at the president of this
+company.
+And told them that I would
+if they didn't fix it in the next 4
+weeks, the company would die, which was
+true.
+That's not a you know [ __ ]
+statement. Cuz the first thing is they
+didn't realize how bad the problem was
+and what the impact would be.
+Um you know, there's like 8 weeks of
+downtime and then there's
+8 weeks of downtime kills the revenue
+curve of the company because it
+it's like missing a sales quarter in
+SAS. Like suddenly your burn rate
+quadruples cuz you got all these sales
+people and no ARR.
+Um
+and then forced them to fly in 30
+engineers from this foreign country and
+get the whole thing done in 4 weeks
+through pure just like
+you know, I was going to headlock these
+guys.
+So, that's a real operating problem
+um that would have killed the company.
+Uh there are there are many others. It
+happens about once a quarter.
+But it's manufacturing. That's
+that's the game.
+>> What's the most recent company killing
+event?
+>> No nothing nothing in the last 3 months.
+But there's one every month.
+But I think this is the point.
+Is you're making you're hard rolling
+sixes every quarter and there's always a
+company killing event once a month.
+Cuz it's manufacturing.
+>> I recently interviewed Keller from
+Zipline. And yeah, he's great.
+>> But by the way, I I I think Keller is
+probably the best deep tech CEO.
+Top five.
+>> I was recently interviewing him and his
+entire timeline was basically, you know,
+like 5 years from now or something. He
+wanted to have a million deliveries a
+day on his network. And then Uber came
+in like a month before the interview and
+basically pulled in the entire timeline
+by 2 and 1/2 years and said I'm going to
+take all of your all your capacity.
+And this completely radically changed
+like how they are thinking about scaling
+their business cuz that's just one
+customer and there's going to be a hell
+of a lot more in 2 and 1/2 years.
+When you're thinking about
+not only like pulling in timelines, but
+also resetting your expectations
+upwards. So you go from like your
+projections were I'm going to make a
+billion dollars revenue 3 years from now
+and suddenly you're like actually I'm
+going to make like 5 billion 3 years
+from now and I need to make a billion
+next year with these like long lead
+times on not only being able to like buy
+CapEx, but also get contracts for that.
+Yeah. How how do you like manage that?
+>> So So for us this actually happened. So
+the
+founders funded our series C, I think it
+was a year ago and then TiVo priced the
+C2 and we just raised a series D. And
+the main reason was because every month
+we're raising forecast.
+And it wasn't like a sales thing. It was
+just like
+Yeah, we we barely have a federal sales
+team. They're great.
+But there's eight of them.
+And yet there's the
+Yeah, every quarter there's 2 billion
+more in pipeline and we're not asking
+for
+So you got two problems there. You've
+got a
+burn rate of talent problem.
+More office engineering to make things
+more scalable, more forward deployed
+engineering to build more contracts, but
+your rate keeps going up like this so
+you can't you can't plan.
+And you've got the CapEx problem.
+So the way we think about it is
+in aggregate.
+Yeah.
+Are we sure that we're going to close
+this contract that if we close it, we're
+going to need 50 more robotics
+engineers? No, no one does.
+Highly competitive bidding processes.
+Competitors of all sides, but we do know
+that we have a 95% statistical chance
+across 10 contracts that we're going to
+need at least 100 robotics engineers.
+So, it kind of doesn't matter.
+So, you aggregate everything and then
+you then you always go like you then you
+bet into the slope.
+Because in a fast-growing business, you
+can always stop hiring for a quarter.
+You can never
+uh restart hiring.
+On the CAPEX side,
+once you've got multiple programs, at
+least for our business, which is
+factories as a service, we can start
+aggregating CAPEX and stuff to shared
+Lego bricks
+and start forward buying them.
+So, you're kind of pulling CAPEX from
+inventory. Now, 20% of the CAPEX you
+can't do this because if there's one
+weird 3D printer that this one
+contract's going to use,
+all right, it's not an aggregate. But
+look, we standardize around FANUC arms
+for everything. Small, medium, large,
+bing, bing, bing.
+In in specific use cases that is
+inefficient. At the company level, what
+it means is that we're buying 300, 200,
+and 100, and then our programs and
+capability engineering teams can pull
+them and plug them into whatever they
+need, and you can massively compress the
+risk and timeline.
+That is actually very hard to execute.
+Um cuz you need to take a program to a
+contract forecast to a simulated which
+which arm are you using? That's not not
+trivial, but the math is really easy.
+And scale has this interesting property
+of making that easy.
+But the the challenging thing is the
+lead times to adjust to that.
+So,
+you know, what is recruiting? Recruiting
+is
+an incredibly strong firewall to make
+sure that
+under pressure,
+no one's going to hire a C+ engineer.
+Okay, let's say we have that.
+Then it is
+marketing and outbound sales.
+If one recruiter can produce four great
+hires
+in highly competitive environment.
+And it takes 90 days to hire a great
+recruiter.
+By the time you understand that you need
+to double recruiting for next year,
+your slack time is 6 months.
+I hire recruiter 90 days, they
+So you have to kind of just bet on scale
+and it has this interesting property
+where it looks like a risk, but it's
+actually it's actually not. You're never
+going to fire people, you're just going
+to like pause hiring for a month at max
+and let it catch up.
+But that was intentional because the
+properties of all these complicated
+CAPEX and long lead time businesses is
+everything gets easier the bigger you
+get. Operating the company gets harder
+every week cuz it's complicated, but the
+risk decisions get
+much more stomachable
+the bigger you get.
+>> So I'm going to talk about this idea of
+like a merchant properties of scale.
+>> Yes.
+>> And
+>> And then that's real.
+>> Yes.
+>> And then not predictable until you're in
+it and then you understand what it
+actually means.
+>> I remember the story where this guy
+wanted to start a like machine shop or
+something and he wanted to buy like a
+laser.
+And he wasn't able to get any financing
+for this laser, so he had to buy it
+outright with his own cash.
+>> The gym.
+>> Actually.
+>> Yeah.
+>> And then suddenly as you kind of scale
+and you're generating a lot of revenue,
+lots of people line up to like fund it
+with debt and other mechanisms.
+>> How do you things kind of shift from 0
+million in revenue to like 1,000 million
+in revenue on the your ability to like
+scale things?
+>> The the operation of the company gets
+harder, but the fundamentals of the
+market get far easier.
+Um
+material suddenly gets cheaper, debt is
+easier,
+being at the front of the CAPEX queue is
+easier cuz you're everyone's biggest
+customer
+cuz the market adjusts. Every business
+wants to grow.
+And if you're the fastest growth engine,
+the market will correct to
+you.
+It's just getting there is very hard.
+What have been the biggest things in
+this business where at the beginning
+they were just impossibly difficult and
+then over the past couple of years
+they've gotten ridiculously simple.
+>> Well, like um it used to be setting up a
+new line of machines was like a [ __ ]
+hell on wheels.
+Um
+and it is hell on wheels for some of the
+teams now, especially when we're doing
+new things, but like
+we've got a playbook.
+You know, it's going to roll out on some
+cadence, you know.
+>> Right now you're at something like
+725-ish
+employees and over the next like 4
+months you're going to almost double
+that. I think hire something like 600
+people. How do you design the company
+where it can actually absorb that new
+influx of hires?
+>> So,
+um there there's a couple of things.
+Um
+the first thing is that our org design
+is is built around
+modular capabilities and programs
+with extremely strong engineering
+leadership
+that roughly have a maximum head count
+of 30 to 40.
+So, the the problem that most people
+face is
+accidentally hiring bad people fast or
+hiring great people that can't integrate
+into the company.
+And in in very large software teams
+like you have a thousand back-end
+engineers, objectively true.
+The way we run is
+that like
+um the Weld engineering team and the
+back-end software team for Weld
+engineering
+together are going from 30 to 70
+which for two competent people, the
+chief Weld engineer and the chief
+software engineer, not that bad.
+So, we have 80 of those.
+And if you get the leadership right
+and you have [snorts] the first five
+engineers have very high standards and
+you just tell them like don't hire
+anyone that
+is not up to your bar.
+Uh you can scale the
+output and capability of the company
+without running into these weird
+bottlenecks where like all of a sudden
+you have 100 back end engineers and now
+there needs to be eight managers cuz
+you're fragmenting it across the board.
+What you have to do before that is
+fragment the APIs of the organization
+such that
+the world team doesn't even know who the
+scheduling team lead is because it's
+just APIs and you need to
+So that's those are two things.
+Um
+The second thing is that
+you need to pick
+you really need to pick what you don't
+care about.
+Cuz I mean
+So
+you need to care about most people start
+with like 10 cultural things that are
+really important that you you know
+I need to get down to two.
+And mostly because in their onboarding
+you're going to say like look we're
+going to fire you if you don't do these
+two things.
+Um
+And for us they're very clear.
+The second thing you need to do is have
+extremely scalable testing.
+Where
+you're not relying on a new engineering
+manager designing a great hiring process
+for a world engineer. The company has
+spent a lot of time on the world
+engineering interview test.
+And anyone who passes unless they're
+trying to be fraudulent is going to be
+default good.
+But anything other than that is kind of
+false. Like
+you're not going to like everybody.
+You're not going to um
+have the same execution culture. As long
+as you have the same pace and the same
+methodology and the same core product
+development principles it's going to be
+fine.
+And then you know the company looks very
+different every month and that's that's
+fine.
+You kind of got to really really really
+pick the sacred cows and most companies
+have far too many of them or they're not
+specific enough. How do you decide which
+cows to axe in in your case?
+>> Judgement. It's very nuanced.
+Some of it's observing like
+hey, we we hired 20 people and they had
+these six rules and this kind of
+it wasn't the clarity of the writing
+wasn't quite there.
+Or it actually doesn't matter.
+You know, it doesn't matter. Like um
+you know, there's like luxury beliefs.
+And okay, like a lot of cultural values
+and a lot of execution values are luxury
+beliefs. And like what are the two or
+three that you really going to care
+about? And are they the most the most
+important thing or is that a luxury
+being small?
+Um
+and and then you you know, it it but
+it's it's it's it's much more art than
+science for sure.
+>> Let's say you're at like a couple
+hundred million in revenue right now and
+you're going to scale very quickly into
+like the billions, but your pipeline is
+growing even faster and your like
+opportunities are growing even faster.
+How do you decide which things to go
+after versus which things to just say
+no?
+>> Mission.
+First.
+Um
+we have a ton of commercial opportunity
+that we can't tackle cuz we don't have
+the resources.
+We care a lot about reindustrialization.
+We care a lot about defense.
+Point number one.
+Point number two is
+where are the where are the doors that
+are open and are going to shut and never
+reopen again? So there are some programs
+that we work with the Department of War
+or the Primes where
+it's the first time a customer has ever
+let a contractor into their division in
+the last 50 years.
+And they're probably never going to do
+it again.
+You know, and there's 20 billion behind
+it. There's a lot of impact behind it.
+So those are cuz you're never going to
+be able to like get in there again.
+As opposed to we're turning down a lot
+of um
+factories as a service business for
+low-cost interceptors.
+Makes perfect sense. There's a ton of
+people who have got great designs.
+Um they haven't scaled manufacturing.
+These things are not hard to produce.
+You you can imagine in your head a low
+cost interceptor factory with a bunch of
+different designs and it's very
+efficient for the market. It's efficient
+for us. We print money. It's much more
+efficient for the
+Neoprims because it's literally cheaper
+for them to go with us so we can load
+balance it then try and Okay.
+You know.
+But um they're going to be many low cost
+interceptor programs. So while I hate
+not being able to partner with those
+companies right now,
+it's it's below the line of mission or
+it's never going to happen again.
+And then the fourth thing which is
+obvious is
+to deploy a factory,
+maximum LEGO bricks inside that factory
+of 50.
+Um we have a long R&D road map to do
+everything.
+Some programs, our product team will say
+to deliver this factory, it requires
+um 20 LEGO bricks, 19 of which we have
+already have.
+Okay.
+So we we might be five engineers with a
+variety risk.
+Some programs, we need 20 LEGO bricks
+and we have one of them.
+Okay, but it's not R&D burn, it's more
+like company level execution risk.
+That those are the easy decisions to
+make because it's like how good is your
+HR software versus the requirements.
+Mostly it's mission and then uh like
+open shut doors.
+>> If you have like way more demand than
+you could possibly like service today,
+what is the like bottleneck for deciding
+to grow faster?
+>> A very careful sense of how over the
+skis the entire company is.
+>> Does that kind of shift day-to-day or
+week-to-week?
+>> Yeah.
+>> If you had to like think through the
+past year, what have been moments where
+you felt like you were over your skis
+versus like completely off on the
+brakes?
+>> I think that's slightly the wrong
+question.
+>> What's the right one?
+>> I think as an individual you have a near
+perfect understanding of where you're at
+in your own technical capability.
+What I find is difficult is that um
+my judgment is based off
+my capability to rapidly hire engineers
+and build something never been seen
+before
+or my 10 best people's capability.
+But we have to realize is that the 10
+people running the 10th program you've
+never met before.
+And you have to put aside your put aside
+your priors
+and let the organization show you where
+reality is at
+and then judge off the worst case
+scenario.
+So like imagine if you were recording 20
+podcasts
+and you never wanted to make a less than
+a B+ podcast.
+But you're and you're doing seven a week
+by yourself and you know when you get to
+eight that the eighth one is like a
+little bit wobbly cuz you're tired.
+Well, the 10th podcast interviewer you
+are
+is not going to be you.
+Um
+but you're growing so fast that you're
+kind of like you're not going to show
+the results of that bad podcast until
+until you see the YouTube numbers in
+month six.
+So how much
+how much how [ __ ] are you before you
+can see the results?
+That that is
+that is
+uh
+very intuitive
+and counterintuitive in your own
+judgment.
+>> Has there ever been a moment where you
+felt like you were doing 10 podcasts a
+week?
+>> Oh, yeah. I mean the first 18 months of
+the company
+for sure.
+We raised $1.3 million and
+and decided to build $200 million worth
+of software and yeah, okay.
+And then definitely in the last
+nine months.
+Uh but I think I'm much better at it
+now.
+And I can self-judge like
+wow, you know, that team is actually
+really doing really good and I just
+[ __ ] blew them up like I'm pretty
+sure I haven't slept, you know?
+It's like drinking too many beers,
+right?
+Um by the time you had the sixth beer,
+you're not going to be able to judge
+whether it's a great idea to like leave
+your keys at home or not.
+The only way to do it is
+um write down a rule
+that is
+once I have my third beer, no matter how
+confident I'm feeling
+the keys are staying
+you know, put aside.
+Because when you're tired or when you're
+manic or when you're winning or losing
+or whatever
+you actually degrade your judgment so
+much. So you have to write down a series
+of what I call Ulysses contracts with
+yourself.
+Because when you're in the state of
+sleep deprivation or or hype
+and actually
+actually I think it's more hype is is
+what kills people.
+A great phrase a a big hedge fund
+investor told me is
+and this is how I think about it is why
+do real estate cycles exist?
+Real estate cycles exist because
+um all new real estate investors are 25
+years old and have not felt the physical
+pain of losing their shirt on real
+estate bets and therefore the cycle
+continues because they they literally
+don't emotionally feel like they're in a
+real estate bubble.
+So which which is obvious because why is
+the market growing? Because the market
+is a poor proxy for a mania or in
+depression.
+So and the new wave of real estate
+investors are going like this.
+And it's it's not the fact that there's
+a risk book that says you're over
+leveraged. It's that like you have not
+felt the gut punch of
+losing your shirt.
+Okay, so if you're really serious about
+it then there's a couple of things
+there's a couple of rules you don't
+break.
+And the point of it is you have to write
+them when you're clear-headed so that
+when you're tired or over your skis, or
+whatever,
+you don't you don't suddenly decide that
+the rules are no longer valid, cuz
+you're incapable of Nurses do this very
+well, you know?
+>> Earlier today, you mentioned that when
+you started the company, or even 3 years
+ago, you just didn't know almost
+anything, especially on like the
+government sales side, and how that
+worked. But then you also had this thing
+where you were like, but you just
+[ __ ] do it.
+>> Sure.
+>> And
+how do you kind of in your mind decide
+what is worth just [ __ ] doing versus
+like, oh, I don't know that, and I'm
+probably not going to know that?
+>> Well, I think if you are starting the
+company,
+and let's say that I think a common
+pattern is you're you're great you're a
+great engineer, but you're terrible at
+recruiting, and the number one thing you
+need to do as an engineering CEO is
+recruit great great people.
+And let's say you've never recruited
+anyone in your life.
+Well, most people are wrong.
+Um you can ask people for advice,
+but the best way to get good at
+weightlifting is just lift weights.
+Okay, so so what I did literally in the
+first 12 weeks of the company, and I've
+never really recruited before,
+is
+yeah, I I read a couple of blog posts,
+and then I was just on 20 screening
+calls a day.
+I was doing outbound, I was screening
+people, I was interviewing people, and
+blah blah blah.
+And very quickly after 8 weeks, you
+pretty much get it.
+Um
+what most people for prevent themselves
+from doing is being completely okay with
+it's not failure, you're just learning
+really fast.
+But it's like bodybuilding. Like, if
+you've never lifted if you've never done
+a bench press before, and you can't lift
+200 lb, that's fine. You just need to
+start with 20 and ramp up.
+But for some reason in business, whether
+it's product development, or
+engineering, or manufacturing, or
+go-to-market, or recruiting, or finance,
+all this stuff is super learnable, but
+it's like just people get very afraid
+that like
+I'm not great at this in 2 weeks and
+suddenly their whole construct of are
+they a good human being or not
+collapses. That's point number one.
+Point number two is if you're a really
+good CEO,
+apart from the basics, which I struggle
+at every day,
+I think if you're running a complicated
+company,
+you have to be the second best person in
+the company at every function.
+The reason why I say second best is you
+want your CFO to be the best
+accounting leader, capital markets. You
+want your
+VP of talent to be the best recruiting
+leader, etc.
+But if you want to hire the best people,
+the best people report to the best CEOs,
+which means you've got to have empathy
+for the function and you've got to be
+able to partner with them on being world
+class.
+I'm not the best engineer at the company
+by a long shot, but I am
+good enough that I'm probably one of the
+best engineering CEOs that people have
+worked for, which means I can make real
+trade-offs with staff engineers in real
+time and make decisions instead of being
+like, "Uh write me a spreadsheet." Same
+thing with finance, same thing with M&A.
+That doesn't mean you're doing it
+yourself, but you have to be good enough
+to be able to judge what is a good
+executive or IC or not. And the only way
+I've found to do that is, you know, you
+don't have to be the best engineer, but
+you
+better [ __ ] be able to write some
+level of code to be able to judge what
+good or bad looks like.
+It's like, "Who's the best jazz
+musician?" Like, I don't know. Like, not
+me.
+But I know enough to be like, "That's
+world class versus that's like a
+poor Rembrandt, you know?"
+>> If you think through like the
+competitive advantages of a business
+like this, I think one of them is the
+finance side and being able to just
+raise unimaginable amounts of money and
+on good terms. How did you kind of think
+through building out the finance
+function so that you guys can raise huge
+amounts of debt and all these weird
+wacky structures in order to pay for all
+this build out.
+>> So,
+um
+first principles.
+And the first principles of CapEx heavy
+businesses is there are only two
+successful CapEx heavy businesses.
+Um number one is you happen to be uh in
+a market like early SpaceX where the
+customer set is already prepaying for
+your build out. So, NASA prepaid all
+their contracts. The Pentagon doesn't do
+this.
+Um retail customers of base power or
+SolarCity don't do this.
+Um it's very rare.
+Data centers don't do this.
+If that's not true,
+then you have to architect your business
+model such that you can access long
+duration infrastructure credit at some
+point.
+At some point.
+And you have to be able to be smart
+enough for predicting that over a 4-year
+time horizons so that you can tell your
+investors,
+"Where is my cost of capital and
+duration curve coming down?"
+Because one of the things you have to
+subsidize, so
+All right. What is engineering?
+Engineering is a subsidy of
+gross margin.
+Because you're saying like, "Hey, I'm
+I'm inventing this new
+um I'm not picking on Jordan wire
+harness business.
+And at some point we're going to be
+faster and cheaper."
+There is at least a year, probably a
+2-year period where that's a lie.
+So, but everyone's used to the fact that
+hey, hire software engineers and at some
+point it's going to be more efficient
+because you're building more software.
+Okay?
+That is a subsidy of your gross margin.
+Now, as a good CEO, you don't want to be
+more than 6 months off that cuz if you
+say it's 2 years and ends up being six,
+then you you know, you're dead in us.
+It's the same with CapEx. CapEx duration
+and CapEx cost.
+Um so, we spend a lot of time saying,
+"What are the business metrics have to
+be?
+And what is the business stability,
+contract duration,
+CapEx, useful life, CapEx uptime such
+that we would be able to scale factories
+using low cost of real estate or
+infrastructure credit.
+And every round, you know, we started
+off with venture debt and then equipment
+leasing and then, you know, a couple of
+rounds down, but we were underwater on
+our financing costs until this late
+Series B.
+And the only reason why people let us do
+that is because we were good enough
+financial engineers to be able to paint
+that paint that picture and paint it
+accurately. So, if you called someone
+that may fund you in year four [snorts]
+and they said, "Hey, if there's a sort
+of business that looks like this and
+they they're doing a 100 million in
+revenue and the durations look like
+this,
+you know, is this financeable at this
+rate?"
+People that we've never met before. And
+a venture investor calls, you know,
+someone in a big credit fund and they
+say, "Yeah."
+Then there's trust that you'll get down
+that curve, but you have to run the
+curve
+like you're running a software
+engineering curve or a cost of customer
+acquisition curve, you know? But it's
+first principles because it has it has
+to happen, otherwise it's not a venture
+scale business and eventually the game
+doesn't work.
+>> Was there some process that you had to
+go through where you were like educating
+venture investors?
+>> Yeah.
+Every round.
+>> What has that like a story or narrative
+been like throughout the different
+rounds?
+>> Well, there's like big demand signal,
+what's changed, etc. The normal venture
+stuff. The financial side was mostly
+um
+I would argue until us there is no
+I think every venture capitalist that
+understands manufacturing or CapEx heavy
+business has invested in Hadrian. And
+every round we have to teach people that
+our way of cost accounting is correct.
+>> What is your way of cost accounting?
+>> It's nothing fancy. It's just that like
+um
+very few
+growth funds or venture capital funds
+can
+accurately understand
+a manufacturing balance sheet
+and how we think about it, which is very
+different. Not like we're making up our
+own accounting rules, but we do
+we do think about it very
+It's a first principles way of thinking
+about where costs are in manufacturing,
+where they aren't, and it's correct.
+But
+you know, you're tapping a venture
+market that's used to investing in
+product companies like Anduril or SaaS
+companies like Databricks.
+Both of which carry almost no CapEx.
+And
+manufacturing accounting and GAAP
+accounting and revenue recognition is
+extremely different than any other
+business model.
+And it's not that in vent- venture
+investors are dumb, it's just that
+they've never seen it before.
+So you have to be
+better than their LPs at being so
+accurate about your numbers and how you
+present them and how you think it
+through they can trust you enough to
+over time outsource
+outsource their critical thinking on
+that domain to
+you, which is a big leap.
+But now when we explain that we're going
+to scorecard a business unit like X,
+it's largely understood that we've
+thought it through in the level of
+detail that if it was a public company,
+anyone would look at it and go like
+actually that's
+not inventive, but that is the correct
+way to
+outside-in think about this company.
+Very high bar, but that's the only way
+to do it.
+>> When you think about the imagine
+competitive advantages are like vectors,
+and
+each one, you know, it could be like you
+get a smaller lead time or like better
+financing options and stuff for
+customers, or you might be able to get
+raised capital cheaper or on a different
+timeline than other competitors. If you
+think about like your competitive
+advantages in this business and the
+other ones that could exist, but you've
+decided like these are not the vectors
+that we're going to optimize for, what
+are those?
+>> So, I'll say two things is
+lower cost of capital or large amounts
+of capital are a derivative of being
+better at executing than anybody else.
+I don't think there are actually
+good fundraisers or bad fundraisers.
+There are better storytellers, but I
+think people that actually end up with
+large amounts of capital have better
+businesses.
+In terms of the things to not optimize
+for
+and one of the things that I was wrong
+about is speed.
+So, we started off with a theory that
+So, there there are
+um there are two markets in American
+manufacturing very broadly
+at least on the technical side. And one
+is print no print.
+Um and our good friend Jim Belouzec runs
+an incredible no print business.
+And there's nothing wrong with it. It's
+amazing.
+We were always in the print business.
+Technology is harder. It's higher
+compliance.
+Um and we picked our first customer,
+which is a very large rocket company,
+with the theory that they're the
+toughest customer and if we
+built a thing they were vaguely happy
+with, we could sell to the primes.
+Which is a pretty standard design
+venture pattern.
+Anyway, it turns out that um
+when we expanded to other customers
+you know, the theory being that
+there are many other growth companies
+and they would pay for speed at this
+complexity high tolerance print level.
+Anyway, it turns out that two things
+were wrong. Thing number one that was
+wrong was there were no other companies
+in that rocket company of any sort of
+scale
+at least at that time.
+So, there were no other startup
+customers.
+And that everyone else's business model
+um they don't care about speed at all.
+And this particular rocket company I
+think is best summed up as they're the
+only space or defense prime that can
+convert speed to value.
+So, uh
+now there's there's an outer limit to
+this statement, which is like you can't
+be slow.
+But the engineering or manufacturing
+cost and complexity of being
+everyone else is at 12 weeks and you're
+at eight and you're cheaper
+versus you're at two when everyone's at
+12 weeks is orders of magnitude.
+So, most of the market just doesn't
+value speed.
+The market very much values flexibility,
+scale, total program cost,
+um
+a lot of other things, but that that was
+one thing I got wrong in the early days
+that we pivoted into.
+>> When you think about the government
+side, uh
+one of the main inputs to having a
+contract in two years is having people
+that trust you today.
+>> Yes.
+>> How did you learn to build the
+relationships where the government wants
+you to win and is like incentivized for
+you to win?
+>> I will tell you how we build trust, but
+it is an inverse of what you just said.
+Cuz what you just said was we want
+government contracts, therefore I would
+want to build trust.
+And I have found in my personal
+relationships, venture investors,
+um certainly the government, certainly
+large enterprise customers,
+that
+if you are serious about the mission
+and you are serious about creating
+value,
+um
+the first thing you should do is create
+value and then
+be so trusted that people come to you
+with your hardest problems
+that if you design a solution that can
+credibly execute them, you will receive
+a contract
+instead of
+trying to
+fake trust or credibility in order to
+win a contract.
+The tactical answer is
+we spent 2 and 1/2 years telling the
+government in Biden 1,
+"We're not ready to tackle any of these
+problems, but here is our advice on how
+we think you should think about policy
+and manufacturing."
+to the point of near frustration.
+And it was real because we could have
+probably won contracts earlier, but
+there was no way we were even close to
+the line of execution of scale. There's
+a lot of stuff that had to be worked
+out, right?
+And I think when you do that honestly,
+not as a sales tactic, cuz people do
+this as a "Oh, shucks, we're not really
+ready for this, you know."
+If you do it honestly, it builds so much
+credibility over the time that when you
+do say we are ready for this,
+people do trust you.
+And equally, we have built a reputation
+of saying
+no to many contracts because we don't
+think they're going to create value to
+the customer.
+And that is, I think, a slow way to
+build a billion-dollar company,
+but it is a very fast way to build a
+hundred-billion-dollar company.
+Like,
+do you want to go on a date and kiss the
+girl by like
+acting like you're rich and taking
+photos with your Porsche on TikTok, or
+you're looking for a wife?
+And we are just the type of people that
+we're not happy to wait,
+but we are honest actors, and by being
+honest and
+execution-driven, you build credibility,
+versus I want credibility and therefore
+I'm like marketing to credibility.
+>> One of the things I really like about
+you is I think you have like a slightly
+different world view than most people
+that I've met.
+And
+I'd almost like to use a metaphor, which
+is like imagine someone start a company
+defense and they're like, "We are going
+to have contracts next year." And you,
+knowing what you know, are like, "Well,
+there's just no way that you're not
+going to have contracts before 24 months
+or like 36 months."
+But people kind of believe that because
+they just don't know.
+>> Sure.
+>> What are the biggest areas where
+conventional wisdom, in your experience,
+is just completely wrong and you've
+figured out some unknown truth?
+>> In any industry, there are many false
+doors.
+And what I mean by that is
+um
+I'll use an analogy.
+Let's say you go into a party.
+And
+it's a really great party full of really
+great people and you really you you know
+you're young and 22 you want to make
+friends and you really want to have
+cigars with the people at the you know
+on the balcony cuz that's where the cool
+people are.
+Many people, I think,
+manipulate the social sphere or uh you
+can stand next to a certain person and
+signal some friendship or insider basis
+and
+and then you get invited to have drinks
+with the host, for example.
+And you're fully convinced that you're
+like in the club now.
+In reality,
+you've taken door number B.
+Cuz most long value families,
+the government, enterprise customers,
+people that you want to hire, people
+that you want to be friends with,
+at a certain point of scale or success
+or credibility,
+um you are forced to build these
+trapdoor immune systems such that you're
+catching disingenuous people.
+And I think an unspoken reality is that
+most people who are disingenuous and are
+trying to seek power
+genuinely believe they are in the room
+and they have simply just fallen into
+the abstract door number B trap.
+And once you really understand that and
+come to terms with the fact that
+the only people who should be in the
+room are the genuine people who are not
+seeking power, they just want to do the
+thing.
+And you just do that, you will
+accidentally find the right people
+who you want to be with or the right
+customers.
+So, when anything is going on, I think
+you're a truth-seeking organization, if
+you're a honest broker,
+and your job your job in enterprise
+sales is to
+advise and provide solutions to the
+customer
+as an expert,
+and only bid on contracts that you
+genuinely believe that you are the best
+to deliver to,
+and you act like it,
+then the market will adopt your vision
+for the world.
+Versus
+hey, we're going to throw up all the
+marketing copy like we're the thing, but
+we're not really the thing. Again, I
+think it's a very fast way to build a
+billion-dollar company
+or a fake marriage. I think it's a very
+slow way to build something real.
+Because
+I do think that honesty and seriousness
+compounds in strange ways that are not
+you can't write down on paper.
+>> Do you have any examples of an
+experience that occurred due to this
+compounding the entire company?
+>> Every round gets easier for us, not
+because we're good at fundraising,
+because in every round
+we have provided more objective data and
+more honesty around what is going to
+happen the next time around. That people
+pass on rounds and then they come back
+around is not because of the hype cycle,
+it's because they realize like
+what you said you would do in the last
+12 months seemed like absolute horse
+[ __ ] and 80% of it came true.
+So,
+because what you're describing to in
+capital allocation or large government
+contracts or talent is trust.
+That gets built over time.
+What people mispredict is how fast that
+compounds.
+And like there are no hacks. You You
+just got to do the right thing.
+And generally the market will
+work that out.
+>> Ideally you spend almost all your time
+on like the highest leverage activity
+that you possibly can be working on. But
+at least in my own experience, I've
+only been able to really understand what
+the high leverage activities were by
+doing a bunch of stuff that wasn't high
+leverage and then realizing in hindsight
+that is not what I should be focused on.
+How has your kind of like time and focus
+shifted over the past couple years to
+the things that are actually high
+leverage versus the things that you
+thought were high leverage?
+>> Uh it changes every day.
+And there are different There are
+different uh I think inflection points.
+I'll give you a tactical example.
+So I've always thought our uh onboarding
+process was like
+okay at best.
+No one's fault, you know, whatever.
+Leverage point number one is you say
+like, "Hey guys, I think this is [ __ ]
+We need to fix it but not that fast."
+Like
+Now I think it's one of the most
+important things because we're in the
+process of hiring 2,000 people.
+So spending an extra hour on onboarding
+means that the productivity or mission
+orientation or vector of 2,000 people is
+massively impacted
+by that hour.
+So that's a It just depends.
+Um
+sometimes the business surprises you
+with like things are really stable. Um
+things are not stable and you need to
+massively intervene. It's mostly about
+what you can pay what you can fix in 3
+months versus what you got to fix
+tomorrow.
+And where the asymmetry of that plays.
+And that's that's not obvious.
+Um
+you know, sometimes it is
+writing a better performance management
+document so the whole company does it
+better. And sometimes it's performance
+managing an individual contributor that
+reports four layers deep.
+It depends. It's It's a hard It's a hard
+call every single time.
+And I'm nowhere near good enough at
+this.
+>> I think right now you're probably kind
+of experiencing like one of the best
+bottlenecks or problems that a startup
+can ever face, which is like insane
+demand and it just keeps on ramping
+faster than you think it will. Same
+thing with Keller's business. When you
+start to see the curve go like this
+consistently, you need to stop planning
+for a linear growth curve and you need
+to figure out like, "Okay, here is where
+our actual projections are going to go
+or our actual business is going to go."
+And then project even further out and
+really shift
+the way that you think about things.
+How have you kind of
+done that? How are you How are you
+predicting an unpredictable future
+better than you used to?
+>> It's all vibes.
+I think that what you want to do is not
+predict things at all is that you want
+to
+massively invest in velocity
+and let the market and the company show
+you how fast you can grow.
+So, I I guess a way of saying this is
+how many engineers can we hire because
+our current productivity rate is X and
+then you know, therefore we Okay.
+When you've got infinite demand, the
+number one thing you should work on is
+where are we not at max velocity today?
+And let everything accelerate right past
+the business.
+You know, I remember seeing this
+interview with Sam and
+you know, he's running the org, right?
+The org is that's a whole other thing.
+And he was always fundraising ahead of
+the org.
+And I think this is a great phrase.
+Cuz you can always find You can always
+slow things down. You can always find
+more customers. You can always say like,
+"Hey,
+200 engineers go and work on this." What
+you can't change is that what you can't
+When you want to speed up you can't is
+velocity of the orgs. So when you've got
+infinite demand, I think the thing is
+just like work on the like maximize the
+velocity and orientation of the org and
+let it go as fast as humanly possible.
+But like
+don't plan what you're I think Ramp does
+this brilliantly.
+There's like we need to ship this
+product by this date because we've got
+some like hairbrained VP of product
+scheme. No, no, no.
+Just have the highest product and
+engineering velocity
+and the highest taste for what products
+to ship next. Ship the products as fast
+as possible and then announce them as
+soon as they're ready.
+versus like this kind of
+we need to do the Salesforce release by
+December Q4 and therefore No, no, no,
+just go as fast as [ __ ] possible and
+focus on the cadence of how fast you're
+shipping stuff
+and then let and then
+announce it when it's done and then the
+you see this clip rate go up, up, up,
+up, up and then try and build a lot of
+like try and build a lot of leverage.
+Uh that's kind of how I got to this.
+>> Imagine that as the CEO of an
+organization that's moving like this,
+you are effectively when you start it,
+you're on this treadmill and it's set to
+one and then as time goes on, it gets
+reset to two and then three and then
+three and a half and four and it just
+keeps on moving up and up and up.
+What does it actually feel like
+when the organization and the company
+starts moving at a pace where you're
+like running at 5 miles or 6 miles or 7
+miles an hour
+and then you're like, "Ah, [ __ ] I
+wasn't I haven't trained for you know,
+eight or nine or 10."
+>> Yeah, I think the other funny example is
+the treadmill's going at 10.
+>> Right.
+>> And
+you were running at 12 and then you got
+to be at eight for a little bit.
+Again, I think it's down to like what
+algorithms of the company are running
+that you're very happy to let run for
+eight to 12 weeks and what has to be
+fixed tomorrow because it's going to
+trail in a weird way.
+Um and then the meta game I found
+honestly is
+energy management.
+And what I mean by that is like
+everyone is what I find is I can
+basically work as hard as possible.
+I think that's a wrong way to think
+about it. I think it is
+through all the problems of the
+business, what do you
+what gives you more energy or neutral
+energy to solve so you can keep going as
+fast as possible versus what like ties
+you out. And I think it's honestly this
+is a very human thing like let's talk
+about the gym. We talked about a
+treadmill. Some people
+they get on the treadmill and they can
+run 20, 30, 40, 60 minutes and they feel
+great.
+Some people can lift weights for 60
+minutes and they want to they want to do
+more.
+Some people it's the opposite, you know.
+Yeah, I hate cardio
+but if you're sitting in front of a
+deadlift
+I can go all day.
+And that is a bit like business like I
+can
+do complex product management every
+single day of the week.
+I've got about three days of high
+switching cost in me and then I'm
+cooked.
+So I I really do structure the things
+that I'm working on based on
+some things I work on for an hour and it
+burns me the hell out and I'm like done
+with the day.
+Um or at least I'm at 50% speed.
+And that's unique. And I think it's the
+same with your people. I think it's the
+same with your organization. Like what
+are you doing? Like where you kind of at
+energetically? Not to be woo woo but I I
+do think this is like a real thing.
+Um
+and honestly like
+there's a hundred difficult problems to
+solve in the day.
+I think you got got to get really really
+good at like
+not taking it personally.
+So if you're going to do the hard thing
+like what what I found actually Sam
+taught me this, which was
+my number one thing is
+something goes wrong,
+I got to fire someone,
+you know, I got to
+do something hard, empathetically
+difficult, let's call it that.
+And I think your gut instinct is write
+it down, schedule it for Thursday,
+and you blow the whole week.
+The kind of it seems flipping at the
+time, but like flicking someone an email
+being like, "Hey, we got to talk
+tomorrow.
+It's about this topic. No big deal." And
+it's in the calendar.
+You remove like as soon as you find
+problem, you got to start actioning it,
+and I think your life gets a lot easier.
+So, my main my main thing on this
+velocity thing is is effectively like
+um
+if you're the type of person that puts
+things to a side because they're
+emotionally painful or they're
+difficult. And for some people this is
+engineering, some people this is HR
+stuff, some people this is, you know,
+they don't want to tell the the CFO they
+spent too much money, whatever it is.
+Kind of just do it in 2 seconds as soon
+as you see it and don't think about it.
+I will go to extensive like working
+until midnight
+drafting everything
+and leaving it all in drafts. So, the
+only thing I have to do in the morning
+is send all the hard stuff out of
+drafts.
+>> [clears throat]
+>> It works.
+Um
+so that's that's that's some of the
+things I've found of like keeping up
+velocity where like how much pain can
+you bear a day?
+You kind of got to trick yourself into
+like
+"Well, you know, Ty, you're you're
+you're a lovely guy, but I I don't think
+we're going to give you an internship,
+right?"
+Um
+if I asked you on that and like I tell
+you on Friday like I'm probably going to
+reschedule the meeting. If I flick you a
+quick note saying, "Hey man, like
+not sure not sure we're going to give
+you a return offer. Let's chat about it
+tomorrow." And I CC someone who like
+let's make sure it's on the calendar at
+9:00 p.m. I I can't avoid it.
+So, there's there's a a of stuff like
+that where you you got to really
+know where you're at, you know?
+>> Just pulling the hard decisions.
+>> And just do it.
+>> Yeah.
+>> And do it kindly, but just do it.

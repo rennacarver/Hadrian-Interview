@@ -1,0 +1,14 @@
+{
+  "type": "END_MILL",
+  "label": "End mill",
+  "fields": {
+    "diameter_mm": { "kind": "decimal", "unit": "mm", "scale": 3, "exclusiveMinimum": 0, "required": true },
+    "overall_length_mm": { "kind": "decimal", "unit": "mm", "scale": 3, "exclusiveMinimum": 0, "required": true },
+    "flute_count": { "kind": "integer", "minimum": 1, "required": true },
+    "corner_radius_mm": { "kind": "decimal", "unit": "mm", "scale": 3, "minimum": 0 },
+    "helix_angle_deg": { "kind": "decimal", "unit": "deg", "scale": 2, "minimum": 0, "maximum": 90 },
+    "flute_length_mm": { "kind": "decimal", "unit": "mm", "scale": 3, "exclusiveMinimum": 0 },
+    "coolant_through": { "kind": "boolean" },
+    "coating": { "kind": "enum", "values": ["TiAlN", "AlTiN", "TiN", "TiCN", "AlCrN", "DLC", "UNCOATED"] }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "DRILL",
+  "label": "Drill",
+  "fields": {
+    "diameter_mm": { "kind": "decimal", "unit": "mm", "scale": 3, "exclusiveMinimum": 0, "required": true },
+    "overall_length_mm": { "kind": "decimal", "unit": "mm", "scale": 3, "exclusiveMinimum": 0, "required": true },
+    "point_angle_deg": { "kind": "decimal", "unit": "deg", "scale": 2, "exclusiveMinimum": 0, "maximum": 180, "required": true },
+    "flute_length_mm": { "kind": "decimal", "unit": "mm", "scale": 3, "exclusiveMinimum": 0 },
+    "coolant_through": { "kind": "boolean" },
+    "coating": { "kind": "enum", "values": ["TiAlN", "AlTiN", "TiN", "TiCN", "AlCrN", "DLC", "UNCOATED"] }
+  }
+}

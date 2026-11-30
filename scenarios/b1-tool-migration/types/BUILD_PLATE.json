@@ -1,0 +1,11 @@
+{
+  "type": "BUILD_PLATE",
+  "label": "Build plate",
+  "fields": {
+    "plate_material": { "kind": "text", "required": true },
+    "plate_x_mm": { "kind": "decimal", "unit": "mm", "scale": 2, "exclusiveMinimum": 0, "required": true },
+    "plate_y_mm": { "kind": "decimal", "unit": "mm", "scale": 2, "exclusiveMinimum": 0, "required": true },
+    "min_thickness_mm": { "kind": "decimal", "unit": "mm", "scale": 2, "exclusiveMinimum": 0 },
+    "surface_finish": { "kind": "text" }
+  }
+}

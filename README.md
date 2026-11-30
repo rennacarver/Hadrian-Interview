@@ -1,6 +1,18 @@
 # Hadrian Interview Prep — Forward Deployed Engineer
 
-Prep notes for the Hadrian FDE interview loop. See [FDE Role Description.md](FDE%20Role%20Description.md) for the full job posting and [Leadership Mock Interview.md](Leadership%20Mock%20Interview.md) for a practice script. For the builder round, see [Builder Mock Interview.md](Builder%20Mock%20Interview.md).
+Prep notes for the Hadrian FDE interview loop. See [FDE role description](prep/fde-role-description.md) for the full job posting and [Leadership mock interview](prep/leadership-mock-interview.md) for a practice script. For the builder round, see [Builder mock interview](prep/builder-mock-interview.md).
+
+## Layout
+
+```
+prep/                          interview notes and mock scripts
+scenarios/
+  a1-routing-validator/        Scenario A: routing validation (TypeScript, vitest)
+  b1-tool-migration/           Scenario B: tooling library SQL Server → Postgres
+  c1-lead-time-estimator/      Scenario C: job lead-time estimate
+```
+
+Each scenario has its own `spec.md`; run `npm install && npm test` inside it.
 
 ## Schedule
 
@@ -54,7 +66,7 @@ WHO creates input → INPUT (shape?) → CHECK/TRANSFORM (rules?) → OUTPUT (sh
 - **Ask what makes it hard:** "What makes this harder than it looks?" and "Why hasn't this been automated already?"
 - **Play it back** before writing the spec: "So X creates Y, we check it against Z, and W acts on the result at time T. Right?"
 
-Example from the routing-validation mock ([Builder Mock Interview.md](Builder%20Mock%20Interview.md)):
+Example from the routing-validation mock ([Builder mock interview](prep/builder-mock-interview.md)):
 
 ```
 ME (15, not programmers) → routing JSON (a graph, not a list) → check against customer's rules

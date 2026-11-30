@@ -1,6 +1,6 @@
 # Mock Builder Interview — Hadrian FDE (Part 1, 60 min)
 
-A practice session for Builder Interview Part 1. It's built from the recruiter's description in the [README](README.md#builder-interview-part-1-60-min-microsoft-teams), the [FDE role description](FDE%20Role%20Description.md), and the problem themes candidates report on Glassdoor.
+A practice session for Builder Interview Part 1. It's built from the recruiter's description in the [README](../README.md#builder-interview-part-1-60-min-microsoft-teams), the [FDE role description](fde-role-description.md), and the problem themes candidates report on Glassdoor.
 
 **How to use it:** Have a partner play the Hadrian engineer using the script and the **interviewer-only facts** for one scenario. Don't read those facts yourself first, because the point is to practice pulling them out with questions. If you're practicing alone, use the [solo prompt](#practicing-solo-with-claude) to have Claude play the interviewer. Use the same laptop, tools and Claude Code setup you'll use on the day, and run the full 60 minutes on a timer.
 
@@ -277,6 +277,6 @@ Rules:
 
 ## Sources
 
-- Recruiter notes and logistics in the [README](README.md)
-- [FDE role description](FDE%20Role%20Description.md)
+- Recruiter notes and logistics in the [README](../README.md)
+- [FDE role description](fde-role-description.md)
 - [Glassdoor — Hadrian interview questions](https://www.glassdoor.com/Interview/Hadrian-Interview-Questions-E5364733.htm) (schema migration, process validation and concurrent graph traversal themes that inspired Scenarios A–C)
